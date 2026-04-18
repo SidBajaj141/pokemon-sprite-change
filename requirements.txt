@@ -1,0 +1,14 @@
+# ─────────────────────────────────────────────────────────────
+# Neural Style Transfer  –  Pokémon Edition
+# Requirements
+# ─────────────────────────────────────────────────────────────
+
+# Core deep-learning framework
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Image handling
+Pillow>=9.0.0
+
+# Numerical utilities (installed by torch, listed explicitly for clarity)
+numpy>=1.23.0
